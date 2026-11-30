@@ -1,7 +1,0 @@
-:HL["/underground/_next/static/chunks/0nkewlt9k9owj.css","style"]
-:HL["/underground/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/underground/_next/static/media/6e7755c9813efd51-s.p.0pan85mumqyf3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"nights","s":[]},"h":65600,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["api","pub"]},"h":196656,"c":"$Q2"}]]
-0:{"b":"6YsVOxW6A6FAakuTglszm","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

@@ -41,24 +41,24 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/takeaway" />
 </url>
 <url>
-<loc>https://emmasimoncelli.github.io/underground/it/games</loc>
-<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/games" />
+<loc>https://emmasimoncelli.github.io/underground/it/giochi</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/giochi" />
 <xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/games" />
 </url>
 <url>
 <loc>https://emmasimoncelli.github.io/underground/en/games</loc>
-<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/games" />
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/giochi" />
 <xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/games" />
 </url>
 <url>
-<loc>https://emmasimoncelli.github.io/underground/it/serate</loc>
-<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/serate" />
-<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/nights" />
+<loc>https://emmasimoncelli.github.io/underground/it/eventi</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/eventi" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/party" />
 </url>
 <url>
-<loc>https://emmasimoncelli.github.io/underground/en/nights</loc>
-<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/serate" />
-<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/nights" />
+<loc>https://emmasimoncelli.github.io/underground/en/party</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/it/eventi" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/en/party" />
 </url>
 <url>
 <loc>https://emmasimoncelli.github.io/underground/it/dove-siamo</loc>
