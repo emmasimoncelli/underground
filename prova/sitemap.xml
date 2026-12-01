@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it/menu</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/menu" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/menu" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en/menu</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/menu" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/menu" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it/prenota</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/prenota" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/book" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en/book</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/prenota" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/book" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it/asporto</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/asporto" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/takeaway" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en/takeaway</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/asporto" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/takeaway" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it/giochi</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/giochi" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/games" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en/games</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/giochi" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/games" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it/eventi</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/eventi" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/party" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en/party</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/eventi" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/party" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/it/dove-siamo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/dove-siamo" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/find-us" />
+</url>
+<url>
+<loc>https://emmasimoncelli.github.io/underground/prova/en/find-us</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://emmasimoncelli.github.io/underground/prova/it/dove-siamo" />
+<xhtml:link rel="alternate" hreflang="en" href="https://emmasimoncelli.github.io/underground/prova/en/find-us" />
+</url>
+</urlset>
