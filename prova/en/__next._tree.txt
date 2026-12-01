@@ -2,4 +2,4 @@
 :HL["/underground/prova/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"u7h1uWSSkyqbMR4AbhGOI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KkZD2Yo3YmC3HiU4HGGGk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
